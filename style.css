@@ -1,0 +1,128 @@
+body {
+  display: flex;
+  justify-content: center;   
+  align-items: center;       
+  height: 100vh;           
+  margin: 0;  
+}
+
+.everything{
+    background-color: hsl(275, 100%, 97%);
+    height: 65vh;
+}
+
+.container{
+    background-color: hsl(0, 100%, 100%);
+    width: 630px;
+    padding-left: 50px;
+    margin-left: 350px;
+    border-radius: 15px;
+    position: absolute;
+    top: 400px;
+    height: 400px;
+}
+
+ .background-pattern{
+    position: relative;
+ }
+.main{
+    display: flex;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 700;
+}
+
+.faqs-section{
+    margin-left: 20px;
+    color:hsl(292, 42%, 14%);
+}
+
+.section1
+
+.faq-item1{
+    display: flex;
+}
+
+.minus-icon{
+    margin-left: 130px;
+}
+
+.answer-section1{
+   display: none;
+   width: 600px;
+   font-size: 16px;;
+   font-family: "Work Sans", sans-serif;
+   font-weight: 700;
+}
+
+.section2
+
+.faq-item2{
+    display: flex;
+}
+
+.plus-icon1{
+    margin-left: 350px;
+}
+
+.answer-section2{
+   display: none;
+   width: 600px;
+   font-size: 16px;
+   font-family: "Work Sans", sans-serif;
+   font-weight: 400;
+}
+
+.section3
+
+.faq-item3{
+    display: flex;
+}
+
+.plus-icon2{
+    margin-left: 110px;
+}
+
+.answer-section3{
+    display: none;
+    width: 600px;
+    font-size: 16px;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+}
+
+.section4
+
+.faq-item4{
+    display: flex;
+}
+
+.answer-section4{
+    display: none;
+    width: 600px;
+    font-size: 16px;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+}
+
+.plus-icon3{
+    margin-left: 10px;
+}
+.thin-line{
+    border: none;
+    margin: 5px 0;
+}
+.first-section:hover,
+.second-section:hover,
+.third-section:hover,
+.fourth-section:hover {
+  color: hsl(292, 42%, 55%);
+  cursor: pointer;
+}
+
+.first-section,
+.second-section,
+.third-section,
+.fourth-section {
+  font-family: "Work Sans", sans-serif;
+  font-weight: 600;
+}
